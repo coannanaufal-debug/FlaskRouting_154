@@ -81,7 +81,9 @@ story.append(
         "lewat <font face='Courier'>render_template()</font>. Route <font face='Courier'>/</font> "
         "menampilkan form, <font face='Courier'>/login</font> memproses POST/GET, dan GET tanpa "
         "nama menampilkan kembali form dengan pesan validasi. Action form memakai "
-        "<font face='Courier'>{{ url_for('login') }}</font>.",
+        "<font face='Courier'>{{ url_for('login') }}</font>. Tampilan dibuat sebagai card login "
+        "sederhana dengan CSS di folder <font face='Courier'>static/</font> yang dimuat lewat "
+        "<font face='Courier'>url_for('static', filename='style.css')</font>.",
         body,
     )
 )
@@ -92,6 +94,10 @@ story.append(Spacer(1, 10))
 
 story.append(Paragraph("Kode Lengkap &mdash; templates/html.html", h2))
 story.append(code_block(BASE / "templates" / "html.html"))
+story.append(Spacer(1, 10))
+
+story.append(Paragraph("Kode Lengkap &mdash; static/style.css", h2))
+story.append(code_block(BASE / "static" / "style.css"))
 
 story.append(PageBreak())
 story.append(Paragraph("Hasil Eksekusi Project", h2))
@@ -115,6 +121,7 @@ story.append(
         "Struktur: <font face='Courier'>pp.py</font>, "
         "<font face='Courier'>templates/html.html</font>, "
         "<font face='Courier'>requirements.txt</font>, "
+        "<font face='Courier'>static/style.css</font>, "
         "<font face='Courier'>README.md</font>, dan folder screenshots.",
         body,
     )

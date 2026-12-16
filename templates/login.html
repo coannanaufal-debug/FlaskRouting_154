@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <meta charset="utf-8">
+      <title>Form Login Flask</title>
+   </head>
+   <body>
+      <h2>Form Login Flask</h2>
+
+      {% if error %}
+      <p style="color:red;">{{ error }}</p>
+      {% endif %}
+
+      <!-- action memakai url_for() sehingga form terhubung ke route Flask -->
+      <form action="{{ url_for('login') }}" method="post">
+         <p>Enter Name:</p>
+         <p><input type="text" name="nm" /></p>
+         <p><input type="submit" value="submit" /></p>
+      </form>
+   </body>
+</html>
